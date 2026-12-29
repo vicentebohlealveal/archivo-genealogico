@@ -1,5 +1,7 @@
 # Archivo genealógico
 
+**Español** · [English](README.en.md)
+
 **Un árbol familiar privado, hecho para que participe toda la familia.** Corre en tu propia página, es gratis, no tiene publicidad y los datos quedan en tu base.
 
 [**▶ Ver la demo**](https://vicentebohlealveal.github.io/archivo-genealogico/demo.html) · [Instalar](docs/INSTALAR.md) · [Metodología](docs/METODOLOGIA.md) · [Formato de los datos](docs/DATOS.md)
@@ -7,8 +9,6 @@
 ![Recorrido por el árbol, la ficha de una persona, el abanico, un viaje en barco animado y la cronología](imagenes/recorrido.gif)
 
 > **Todas las personas de la demo son inventadas.** Este repositorio no contiene datos de ninguna familia real.
-
-*A private, self-hosted family tree web app in Spanish, with an evidence-based research method. Demo data is fictional.*
 
 ## Por qué existe
 Los servicios de genealogía cobran por mes y guardan los datos de tu familia en sus servidores. Además, suelen mostrar igual de seguro un dato probado que una suposición. Aquí el árbol es tuyo, solo entra quien tú invitas y **cada dato dice cuánto se sabe de él**.
