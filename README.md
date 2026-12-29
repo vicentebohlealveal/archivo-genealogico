@@ -32,6 +32,21 @@ Por familia, ancestros, abanico, descendientes y grafo de parentescos. Todo se o
 |---|---|
 | ![Abanico de ancestros de cuatro generaciones](imagenes/abanico.png) | ![Cronología de nacimientos y matrimonios](imagenes/cronologia.png) |
 
+### Escudos y apellidos
+Cada escudo se abre con su significado, y una guía enseña a leerlos. También hay una sección con lo que quiere decir cada apellido y qué tan seguro es.
+
+![Escudos inventados de cuatro familias de ejemplo](imagenes/escudos.png)
+
+### Qué tan segura es cada línea
+Una línea vale lo que su eslabón más débil. La ficha de cada antepasado muestra un color por eslabón y qué falta probar.
+
+![Ficha con la seguridad de la línea y un eslabón por probar](imagenes/seguridad.png)
+
+### Un estudio que se calcula solo
+Apellidos, nombres que se repiten, cuánto duraba una generación, quiénes unen a las familias, lo más antiguo de cada una y dónde se corta cada línea.
+
+![Torta de apellidos de la familia de ejemplo](imagenes/estudio.png)
+
 ### Seis temas
 ![El mismo árbol en seis temas de color](imagenes/temas.png)
 
@@ -42,7 +57,7 @@ Por familia, ancestros, abanico, descendientes y grafo de parentescos. Todo se o
 - **Ingreso por invitación.** Quien no tiene acceso puede pedirlo; tú apruebas.
 - **La familia propone, tú decides.** Nada entra al árbol sin revisión.
 - **Vista simple** para quien no usa mucho el computador, y vista completa.
-- **Escudos** con su fuente y con el aviso de si el parentesco está probado.
+- **Vista «Todos»**: un punto por persona, para mirar miles sin perderse.
 - **Cuaderno de investigación** con lo que falta por buscar.
 - **Respaldo y copia sin conexión**, para no depender de nadie.
 
@@ -71,16 +86,18 @@ Descarga el repositorio (**Code → Download ZIP**), descomprímelo y abre `demo
 El detalle está en [docs/INSTALAR.md](docs/INSTALAR.md).
 
 ## La metodología
+Cómo buscar, cómo decidir si dos registros son la misma persona, cómo sumar gente nueva y cómo empezar con una familia desde cero está en [**docs/METODOLOGIA.md**](docs/METODOLOGIA.md). Trae también un texto listo para pedirle ayuda a un asistente de IA.
+
 | Nivel | Qué significa |
 |---|---|
-| **A** | Documento original leído |
+| **A** | Documento original leído, o testimonio directo |
 | **B** | Dos fuentes independientes que coinciden |
 | **C** | Genealogía publicada o índice |
 | **D** | Tradición familiar |
 | **H** | Hipótesis: falta la prueba |
 | **X** | Las fuentes se contradicen |
 
-Un apellido igual no prueba parentesco, las hipótesis se marcan y de las personas vivas se guarda lo mínimo. Las reglas completas están en [docs/METODOLOGIA.md](docs/METODOLOGIA.md).
+Un apellido igual no prueba parentesco, las hipótesis se marcan y de las personas vivas se guarda lo mínimo.
 
 ## Qué hay en cada carpeta
 | Archivo | Para qué sirve |
@@ -101,7 +118,7 @@ Un apellido igual no prueba parentesco, las hipótesis se marcan y de las person
 Si encuentras un error o tienes una idea, abre un *issue*. **No publiques datos ni capturas de personas reales:** usa la familia de ejemplo.
 
 ## Créditos
-Hecho por [Vicente Bohle Alveal](https://github.com/vicentebohlealveal). Mapa: Natural Earth (dominio público), por medio de world-atlas. Letras: Google Fonts. Base e ingreso: supabase-js.
+Hecho por [Vicente Bohle Alveal](https://github.com/vicentebohlealveal). Mapa: Natural Earth (dominio público), por medio de world-atlas. Letras: Google Fonts. Figuras de los escudos: [game-icons.net](https://game-icons.net) (CC BY 3.0). Base e ingreso: supabase-js.
 
 ## Licencia
 [PolyForm Noncommercial 1.0.0](LICENSE). Puedes usarlo, cambiarlo y compartirlo gratis **para fines no comerciales**: tu familia, estudio, investigación u organizaciones sin fines de lucro. Al compartirlo, incluye la licencia y el aviso de autoría.

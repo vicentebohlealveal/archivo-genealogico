@@ -34,6 +34,21 @@ By family, ancestors, fan chart, descendants and relationship graph. Everything 
 |---|---|
 | ![Fan chart with four generations of ancestors](imagenes/abanico.png) | ![Timeline of births and marriages](imagenes/cronologia.png) |
 
+### Coats of arms and surnames
+Every coat of arms opens with its meaning, and a guide teaches how to read them. Another section says what each surname means and how certain that is.
+
+![Invented coats of arms for four sample families](imagenes/escudos.png)
+
+### How solid each line is
+A line is worth as much as its weakest link. Each ancestor's profile shows one colour per link and what is left to prove.
+
+![A profile showing how solid the line is, with one link to prove](imagenes/seguridad.png)
+
+### A study that calculates itself
+Surnames, repeated names, how long a generation lasted, who holds the families together, the oldest person in each one and where each line stops.
+
+![Surname chart of the sample family](imagenes/estudio.png)
+
 ### Six themes
 ![The same tree in six color themes](imagenes/temas.png)
 
@@ -44,7 +59,7 @@ By family, ancestors, fan chart, descendants and relationship graph. Everything 
 - **Invitation-only access.** Anyone without access can request it, and you approve.
 - **Relatives propose, you decide.** Nothing enters the tree without review.
 - **Simple view** for less technical relatives, plus a full view.
-- **Coats of arms** with their source and a note on whether kinship is proven.
+- **"Everyone" view**: one dot per person, to look at thousands without getting lost.
 - **Research notebook** listing what is still missing.
 - **Backups and an offline copy**, so you don't depend on anyone.
 
@@ -73,6 +88,8 @@ Download the repository (**Code → Download ZIP**), unzip it and open `demo.htm
 The full steps are in [docs/INSTALAR.md](docs/INSTALAR.md) (Spanish).
 
 ## The research method
+How to search, how to decide whether two records are the same person, how to add new people and how to start a family from scratch: [**docs/METHODOLOGY.md**](docs/METHODOLOGY.md). It also includes a ready-made text for asking an AI assistant for help.
+
 | Level | Meaning |
 |---|---|
 | **A** | Original record, read directly |
@@ -103,7 +120,7 @@ A shared surname does not prove kinship, hypotheses are labeled, and as little a
 Found a bug or have an idea? Open an issue, in English or Spanish. **Please don't post data or screenshots of real people:** use the example family.
 
 ## Credits
-Made by [Vicente Bohle Alveal](https://github.com/vicentebohlealveal). Map: Natural Earth (public domain), via world-atlas. Fonts: Google Fonts. Database and sign-in: supabase-js.
+Made by [Vicente Bohle Alveal](https://github.com/vicentebohlealveal). Map: Natural Earth (public domain), via world-atlas. Fonts: Google Fonts. Coat of arms figures: [game-icons.net](https://game-icons.net) (CC BY 3.0). Database and sign-in: supabase-js.
 
 ## License
 [PolyForm Noncommercial 1.0.0](LICENSE). You may use, change and share it for free **for noncommercial purposes**, such as your family, study, research or nonprofit organizations. When you share it, include the license and the copyright notice.
