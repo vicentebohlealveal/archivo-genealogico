@@ -30,3 +30,10 @@ Quien no tenga acceso puede tocar «Pide acceso». Antes de aprobar, confirma po
 - Entra con un correo que no esté invitado y comprueba que no se ve nada.
 - Descarga un respaldo desde el menú y guárdalo.
 - Si guardas tu copia en GitHub, que el repositorio sea **privado**.
+
+## Otra familia
+Cada familia necesita **su propia base y su propia página**. No mezcles dos familias en el mismo proyecto de Supabase: los permisos se dan por base, y quien entra a una vería la otra.
+
+1. Descarga este repositorio de nuevo, en otra carpeta.
+2. Repite los pasos 1 a 5 con un proyecto nuevo.
+3. Sigue [la metodología](METODOLOGIA.md#empezar-con-una-familia-nueva) para partir.
