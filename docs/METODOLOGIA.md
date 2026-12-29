@@ -1,5 +1,7 @@
 # Metodología
 
+**Español** · [English](METHODOLOGY.md)
+
 La regla principal: **el árbol muestra lo que se sabe y también cuánto se sabe.** Nada se inventa para llenar un espacio.
 
 ## Niveles de evidencia
